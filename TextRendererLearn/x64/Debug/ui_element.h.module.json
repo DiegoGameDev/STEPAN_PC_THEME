@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\ui_element.h.obj",
+            "outputs": [
+                "C:\\Users\\DiegoMoggingBytes\\Desktop\\temp\\GameGLFW\\GameGLFW\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\DiegoMoggingBytes\\Desktop\\temp\\GameGLFW\\GameGLFW\\x64\\Debug\\ui_element.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "ui_element.h",
+                    "source-path": "c:\\users\\diegomoggingbytes\\desktop\\temp\\gameglfw\\gameglfw\\ui_element.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\freetyped.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\libzd.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\bz2d.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\libpng16d.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\brotlidec.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\`\brotlicommon.dll
+C:\Users\DiegoMoggingBytes\Desktop\temp\GameGLFW\GameGLFW\x64\Debug\GameGLFW.vcxproj.Up2Date

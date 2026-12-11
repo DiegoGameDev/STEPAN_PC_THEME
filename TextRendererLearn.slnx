@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GameGLFW/GameGLFW.vcxproj" Id="a63a7359-4174-4c78-b500-aeebeddbff51" />
+</Solution>

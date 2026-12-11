@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\diegomoggingbytes\\desktop\\temp\\gameglfw\\gameglfw\\layoutconstructor.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\diegomoggingbytes\\desktop\\temp\\gameglfw\\gameglfw\\layout.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

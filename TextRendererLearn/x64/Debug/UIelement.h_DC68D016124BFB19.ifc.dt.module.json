@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\UIelement.obj",
+            "outputs": [
+                "x64\\Debug\\UIelement.h_DC68D016124BFB19.ifc.dt.module.json",
+                "x64\\Debug\\UIelement.h_DC68D016124BFB19.ifc.dt.d.json",
+                "x64\\Debug\\UIelement.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\DiegoMoggingBytes\\Desktop\\temp\\GameGLFW\\GameGLFW\\UIelement.h",
+                    "source-path": "c:\\users\\diegomoggingbytes\\desktop\\temp\\gameglfw\\gameglfw\\uielement.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

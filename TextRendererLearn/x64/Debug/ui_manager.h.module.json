@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\ui_manager.h.obj",
+            "outputs": [
+                "C:\\Users\\DiegoMoggingBytes\\Desktop\\temp\\GameGLFW\\GameGLFW\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\DiegoMoggingBytes\\Desktop\\temp\\GameGLFW\\GameGLFW\\x64\\Debug\\ui_manager.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "ui_manager.h",
+                    "source-path": "c:\\users\\diegomoggingbytes\\desktop\\temp\\gameglfw\\gameglfw\\ui_manager.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
